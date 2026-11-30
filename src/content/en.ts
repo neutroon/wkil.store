@@ -210,8 +210,7 @@ export const en: Content = {
       {
         icon: 'whatsapp',
         title: 'Order confirmation on WhatsApp',
-        body: "Wkil, a separate WhatsApp product with its own account, confirms each new order with the customer and updates it in your store. The connection isn't open yet.",
-        soon: true,
+        body: "Wkil, a separate WhatsApp product with its own account, confirms each new order with the customer and updates it in your store. You can link it to your store from your Admin Panel.",
       },
     ],
   },
@@ -290,7 +289,7 @@ export const en: Content = {
       },
       {
         q: 'Do I need a WhatsApp order-confirmation service?',
-        a: "No, your store works without one. Wkil, which confirms orders on WhatsApp, is a separate product with its own account, and connecting it isn't open yet. Once it is, an order the customer cancels themselves on WhatsApp within {cancelDays} days won't be charged to you.",
+        a: "No, your store works without one. Wkil, which confirms orders on WhatsApp, is a separate product with its own account, and you can link it to your store. An order the customer cancels themselves on WhatsApp within {cancelDays} days won't be charged to you.",
       },
       {
         q: 'Can I try it before I pay anything?',
